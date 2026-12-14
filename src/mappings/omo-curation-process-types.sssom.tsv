@@ -1,0 +1,21 @@
+#curie_map:
+#  ECO: http://purl.obolibrary.org/obo/ECO_
+#  OMO: http://purl.obolibrary.org/obo/OMO_
+#  orcid: https://orcid.org/
+#  prov: http://www.w3.org/ns/prov#
+#  semapv: https://w3id.org/semapv/vocab/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#mapping_set_id: http://purl.obolibrary.org/obo/omo/mappings/omo-curation-process-types.sssom.tsv
+#license: https://creativecommons.org/publicdomain/zero/1.0/
+#subject_type: owl class
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	author_id	comment
+OMO:0002100	curation process	skos:broadMatch	prov:Activity	Activity	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002100	curation process	skos:narrowMatch	semapv:MappingActivity	mapping activity	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779	SEMAPV covers the same ground restricted to mappings.
+OMO:0002102	manual curation	skos:narrowMatch	semapv:ManualMappingCuration	manual mapping curation	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002102	manual curation	skos:relatedMatch	ECO:0000352	evidence used in manual assertion	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779	ECO describes the evidence, not the process.
+OMO:0002103	automated statement generation	skos:relatedMatch	ECO:0000501	evidence used in automatic assertion	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779	ECO describes the evidence, not the process.
+OMO:0002106	logical inference	skos:narrowMatch	semapv:LogicalReasoning	logical reasoning matching process	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002109	machine learning-based statement generation	skos:narrowMatch	semapv:MachineLearningBasedMatching	machine learning-based matching process	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002110	generative AI-based statement generation	skos:narrowMatch	semapv:LLMBasedMatching	LLM-based matching process	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002111	agent-based statement generation	skos:narrowMatch	semapv:AgentBasedMatching	agent-based matching process	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
+OMO:0002112	statement review process	skos:narrowMatch	semapv:MappingReview	mapping review	semapv:ManualMappingCuration	orcid:0000-0002-7356-1779
